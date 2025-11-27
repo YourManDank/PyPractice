@@ -1,2 +1,2 @@
-# pythonprojects
-python projects
+# pythonpractice
+python practice
